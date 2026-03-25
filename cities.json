@@ -1,0 +1,46 @@
+[
+  {
+    "city": "Seoul",
+    "country": "South Korea",
+    "temp_c": 18,
+    "feels_like": 18,
+    "humidity": 45,
+    "desc": "맑음",
+    "wind_kmph": 9,
+    "updated_at": "2026-03-25 13:27",
+    "emoji": "☀️"
+  },
+  {
+    "city": "Munhaktong",
+    "country": "South Korea",
+    "temp_c": 12,
+    "feels_like": 11,
+    "humidity": 67,
+    "desc": "맑음",
+    "wind_kmph": 14,
+    "updated_at": "2026-03-25 13:27",
+    "emoji": "☀️"
+  },
+  {
+    "city": "Yangchong 2Dong",
+    "country": "South Korea",
+    "temp_c": 14,
+    "feels_like": 13,
+    "humidity": 51,
+    "desc": "가벼운 비",
+    "wind_kmph": 17,
+    "updated_at": "2026-03-25 13:27",
+    "emoji": "🌧️"
+  },
+  {
+    "city": "Minjondong",
+    "country": "South Korea",
+    "temp_c": 12,
+    "feels_like": 10,
+    "humidity": 82,
+    "desc": "흐린",
+    "wind_kmph": 21,
+    "updated_at": "2026-03-25 13:27",
+    "emoji": "🌤️"
+  }
+]
